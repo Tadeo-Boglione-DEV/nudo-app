@@ -1,0 +1,42 @@
+{
+ "version": "0.6.2",
+ "date": "2026-11-30",
+ "files": {
+  "android": {
+   "name": "Nudo-0.6.2-android.apk",
+   "size": 5384864,
+   "sha256": "84ac69fd0b8c877d3d0357914a422a18164031ad9647015d53ed8a0d25fc9152",
+   "url": "https://github.com/Tadeo-Boglione-DEV/nudo-app/releases/download/v0.6.2/Nudo-0.6.2-android.apk"
+  },
+  "debian": {
+   "name": "Nudo-0.6.2-linux-amd64.deb",
+   "size": 101929144,
+   "sha256": "ad1be1c42720315c2be2bb851fee0dc8462c2440dba754a2826fee29f239f6a0",
+   "url": "https://github.com/Tadeo-Boglione-DEV/nudo-app/releases/download/v0.6.2/Nudo-0.6.2-linux-amd64.deb"
+  },
+  "linux": {
+   "name": "Nudo-0.6.2-linux-x86_64.AppImage",
+   "size": 126134121,
+   "sha256": "848ec9e2fdcac6003a6e6246c6b474798810ceee2d056c0f6c7041606a2b4e98",
+   "url": "https://github.com/Tadeo-Boglione-DEV/nudo-app/releases/download/v0.6.2/Nudo-0.6.2-linux-x86_64.AppImage"
+  },
+  "mac-arm64": {
+   "name": "Nudo-0.6.2-mac-arm64.dmg",
+   "size": 120094789,
+   "sha256": "cfcd8e96b63aa6688ddd308baf8f223a50c2a50d3d3eae7b88385cd4bb1ff3b8",
+   "url": "https://github.com/Tadeo-Boglione-DEV/nudo-app/releases/download/v0.6.2/Nudo-0.6.2-mac-arm64.dmg"
+  },
+  "mac-x64": {
+   "name": "Nudo-0.6.2-mac-x64.dmg",
+   "size": 127382303,
+   "sha256": "a02f1c542b7a44fdde0767dd4404f7502cc7501955e24e3611f1e39595648a87",
+   "url": "https://github.com/Tadeo-Boglione-DEV/nudo-app/releases/download/v0.6.2/Nudo-0.6.2-mac-x64.dmg"
+  },
+  "windows": {
+   "name": "Nudo-0.6.2-win-x64.exe",
+   "size": 121027855,
+   "sha256": "1e2d169a52b7510fe79145d0d0d103ba819b5dbf1b30bfdce0595317c62c1cfa",
+   "url": "https://github.com/Tadeo-Boglione-DEV/nudo-app/releases/download/v0.6.2/Nudo-0.6.2-win-x64.exe"
+  }
+ }
+}
